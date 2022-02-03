@@ -139,6 +139,7 @@ The following are the members:
 
 4. OLIVE DRAGO
 
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg" width="300" height="300">|
 
 
 
