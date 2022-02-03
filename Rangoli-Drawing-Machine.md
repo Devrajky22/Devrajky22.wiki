@@ -114,7 +114,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.11 PUGH CHART
 
-..
+
 
 # 1.12 MEMBERS AND MENTORS
 
