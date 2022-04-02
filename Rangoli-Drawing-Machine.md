@@ -125,7 +125,7 @@ This project is done under the guidance of Prof. Rakhee. Kallimani
 
 The following are the members:
 
-1. DEVRAJ YALAVIGI
+1. DEVRAJ K YALAVIGI
 
 |<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpeg" width="300" height="300">|
 
